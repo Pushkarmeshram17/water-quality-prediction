@@ -1,0 +1,10 @@
+,Random Forest (Balanced),Random Forest,Decision Tree
+ph,0.1311,0.1298,0.137
+Sulfate,0.125,0.1262,0.1366
+Hardness,0.1202,0.1218,0.1169
+Chloramines,0.1162,0.1167,0.1256
+Solids,0.1132,0.1115,0.137
+Conductivity,0.1018,0.1021,0.069
+Turbidity,0.0997,0.099,0.1058
+Organic_carbon,0.0967,0.0964,0.0685
+Trihalomethanes,0.096,0.0965,0.1036

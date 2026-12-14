@@ -1,0 +1,83 @@
+{
+  "best_model_by_f1": "Random Forest (Balanced)",
+  "best_model_by_accuracy": "Random Forest",
+  "features": [
+    "ph",
+    "Hardness",
+    "Solids",
+    "Chloramines",
+    "Sulfate",
+    "Conductivity",
+    "Organic_carbon",
+    "Trihalomethanes",
+    "Turbidity"
+  ],
+  "train_medians": {
+    "ph": 7.035,
+    "Hardness": 196.9281,
+    "Solids": 20866.3358,
+    "Chloramines": 7.1182,
+    "Sulfate": 333.0735,
+    "Conductivity": 424.9413,
+    "Organic_carbon": 14.2148,
+    "Trihalomethanes": 66.5657,
+    "Turbidity": 3.9696
+  },
+  "dataset_rows": 3276,
+  "train_rows": 2620,
+  "test_rows": 656,
+  "model_files": {
+    "Logistic Regression": "models\\logistic_regression.joblib",
+    "Logistic Regression (Balanced)": "models\\logistic_regression_balanced.joblib",
+    "Decision Tree": "models\\decision_tree.joblib",
+    "Random Forest": "models\\random_forest.joblib",
+    "Random Forest (Balanced)": "models\\random_forest_balanced.joblib"
+  },
+  "test_metrics": [
+    {
+      "Model": "Random Forest (Balanced)",
+      "CV F1": 0.5398,
+      "Accuracy": 0.6494,
+      "Precision": 0.5691,
+      "Recall": 0.418,
+      "F1-Score": 0.482,
+      "ROC-AUC": 0.6597
+    },
+    {
+      "Model": "Decision Tree",
+      "CV F1": 0.5015,
+      "Accuracy": 0.596,
+      "Precision": 0.4813,
+      "Recall": 0.4531,
+      "F1-Score": 0.4668,
+      "ROC-AUC": 0.5703
+    },
+    {
+      "Model": "Logistic Regression (Balanced)",
+      "CV F1": 0.4155,
+      "Accuracy": 0.5244,
+      "Precision": 0.4146,
+      "Recall": 0.5312,
+      "F1-Score": 0.4658,
+      "ROC-AUC": 0.5474
+    },
+    {
+      "Model": "Random Forest",
+      "CV F1": 0.4575,
+      "Accuracy": 0.6631,
+      "Precision": 0.6378,
+      "Recall": 0.3164,
+      "F1-Score": 0.423,
+      "ROC-AUC": 0.6566
+    },
+    {
+      "Model": "Logistic Regression",
+      "CV F1": 0.0,
+      "Accuracy": 0.6098,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1-Score": 0.0,
+      "ROC-AUC": 0.5481
+    }
+  ]
+}
